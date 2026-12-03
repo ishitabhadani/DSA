@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/ishitabhadani/DSA/tree/master/0007-reverse-integer) |
+| [0066-plus-one](https://github.com/ishitabhadani/DSA/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/ishitabhadani/DSA/tree/master/0202-happy-number) |
 ## Hash Table
 |  |
@@ -18,4 +19,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/ishitabhadani/DSA/tree/master/0202-happy-number) |
+## Array
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/ishitabhadani/DSA/tree/master/0066-plus-one) |
 <!---LeetCode Topics End-->
