@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/ishitabhadani/DSA/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/ishitabhadani/DSA/tree/master/0202-happy-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/ishitabhadani/DSA/tree/master/0066-plus-one) |
+| [0088-merge-sorted-array](https://github.com/ishitabhadani/DSA/tree/master/0088-merge-sorted-array) |
 | [0204-count-primes](https://github.com/ishitabhadani/DSA/tree/master/0204-count-primes) |
 ## Enumeration
 |  |
@@ -51,4 +53,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/ishitabhadani/DSA/tree/master/0050-powx-n) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/ishitabhadani/DSA/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
