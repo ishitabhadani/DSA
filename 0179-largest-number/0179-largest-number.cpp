@@ -1,15 +1,16 @@
-bool check(int a, int b){
-    return to_string(a)+to_string(b)>to_string(b)+to_string(a);
-}
 class Solution {
 public:
     string largestNumber(vector<int>& nums) {
-        string answer = "";
-        sort(nums.begin(), nums.end(), check);
-        for(auto i:nums){
-            answer+=to_string(i);
+        vector<string> s;
+        for(int i : nums){
+            s.push_back(to_string(i));
         }
-        if(answer[0] == '0') return "0";
-        return answer;
+        sort(s.begin(),s.end(), [](const string &a, const string &b){
+            return a+b>b+a;
+        });
+        if(s[0]=="0") return "0";
+        string ans;
+        for (auto& i : s) ans += i;
+        return ans;
     }
 };
