@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/ishitabhadani/DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/ishitabhadani/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ishitabhadani/DSA/tree/master/0088-merge-sorted-array) |
+| [0179-largest-number](https://github.com/ishitabhadani/DSA/tree/master/0179-largest-number) |
 | [0204-count-primes](https://github.com/ishitabhadani/DSA/tree/master/0204-count-primes) |
 ## Enumeration
 |  |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/ishitabhadani/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ishitabhadani/DSA/tree/master/0088-merge-sorted-array) |
+| [0179-largest-number](https://github.com/ishitabhadani/DSA/tree/master/0179-largest-number) |
 ## Quicksort
 |  |
 | ------- |
@@ -68,4 +70,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ishitabhadani/DSA/tree/master/0075-sort-colors) |
+## String
+|  |
+| ------- |
+| [0179-largest-number](https://github.com/ishitabhadani/DSA/tree/master/0179-largest-number) |
+## Greedy
+|  |
+| ------- |
+| [0179-largest-number](https://github.com/ishitabhadani/DSA/tree/master/0179-largest-number) |
 <!---LeetCode Topics End-->
