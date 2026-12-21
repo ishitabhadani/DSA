@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/ishitabhadani/DSA/tree/master/0088-merge-sorted-array) |
 | [0179-largest-number](https://github.com/ishitabhadani/DSA/tree/master/0179-largest-number) |
 | [0204-count-primes](https://github.com/ishitabhadani/DSA/tree/master/0204-count-primes) |
+| [0493-reverse-pairs](https://github.com/ishitabhadani/DSA/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/ishitabhadani/DSA/tree/master/0912-sort-an-array) |
 ## Enumeration
 |  |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/ishitabhadani/DSA/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/ishitabhadani/DSA/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Merge Sort
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/ishitabhadani/DSA/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/ishitabhadani/DSA/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
@@ -104,4 +107,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/ishitabhadani/DSA/tree/master/0912-sort-an-array) |
+## Binary Search
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/ishitabhadani/DSA/tree/master/0493-reverse-pairs) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/ishitabhadani/DSA/tree/master/0493-reverse-pairs) |
+## Segment Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/ishitabhadani/DSA/tree/master/0493-reverse-pairs) |
+## Ordered Set
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/ishitabhadani/DSA/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/ishitabhadani/DSA/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
