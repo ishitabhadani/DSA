@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/ishitabhadani/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ishitabhadani/DSA/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/ishitabhadani/DSA/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/ishitabhadani/DSA/tree/master/0283-move-zeroes) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/ishitabhadani/DSA/tree/master/0088-merge-sorted-array) |
 | [0179-largest-number](https://github.com/ishitabhadani/DSA/tree/master/0179-largest-number) |
 | [0204-count-primes](https://github.com/ishitabhadani/DSA/tree/master/0204-count-primes) |
+| [0283-move-zeroes](https://github.com/ishitabhadani/DSA/tree/master/0283-move-zeroes) |
 | [0493-reverse-pairs](https://github.com/ishitabhadani/DSA/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/ishitabhadani/DSA/tree/master/0912-sort-an-array) |
 ## Enumeration
